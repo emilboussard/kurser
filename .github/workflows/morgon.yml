@@ -6,10 +6,22 @@ name: Morgon
 # startar 08.24 (sedan 2026-11-24, efter svenska morgonrapporter 07.00–08.00 och före börsöppning 09.00; tidigare
 # 06.10 och 06.39). Den första körningen som startar högst 5 h 35 min före 08.02 väntar och hämtar; körningar som
 # startar tidigare eller efter 08.02 hoppar över (en senare eller tidigare körning tar det).
+#
+# Stafett (sedan 2026-12-01): GitHubs schema släpade 11–13 timmar 30 nov–1 dec, så ingen av de sex starterna
+# hann före 08.02 och nyhetsfilen 1 dec var från dagen före. En körning som startar högst 16 timmar före
+# 08.02 väntar därför 5 h 30 min och startar sedan en ny körning av sig själv (workflow_dispatch med
+# GITHUB_TOKEN, som GitHub tillåter), som räknar om och väntar vidare. Den första körningen som når fönstret
+# tar alltså hand om hämtningen, även om GitHubs schema släpar. Fler starter under dagen före gör att någon
+# alltid landar inom 16 timmar före 08.02, hur mycket schemat än släpar (upp till ca 14 timmar).
 on:
   schedule:
-    # Kvällen före (söndag–torsdag UTC) och natten (måndag–fredag UTC), flera försök eftersom GitHub hoppar över körningar.
-    # Flyttade två timmar 2026-11-24 när måltiden gick från 06.10 till 08.02.
+    # Dagen före (söndag–torsdag UTC, sedan 2026-12-01), kvällen före och natten (måndag–fredag UTC), flera
+    # försök eftersom GitHub släpar och hoppar över körningar. Flyttade två timmar 2026-11-24 när måltiden gick
+    # från 06.10 till 08.02.
+    - cron: "15 10 * * 0-4"
+    - cron: "15 13 * * 0-4"
+    - cron: "15 16 * * 0-4"
+    - cron: "15 19 * * 0-4"
     - cron: "10 22 * * 0-4"
     - cron: "40 23 * * 0-4"
     - cron: "50 0 * * 1-5"
@@ -22,6 +34,10 @@ on:
         description: "Hämta kl. (HH:MM svensk tid, i dag eller nästa vardag)"
         required: false
         default: "08:02"
+      maxvanta:
+        description: "Längsta väntan i en körning, minuter (335; lägre bara för test av stafetten)"
+        required: false
+        default: "335"
   push:
     paths:
       - ".github/workflows/morgon.yml"
@@ -30,6 +46,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # stafetten startar nästa körning med gh workflow run
 
 concurrency:
   group: morgon
@@ -48,16 +65,24 @@ jobs:
             MAL=$(curl -sSf "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/trigger/morgon.txt" 2>/dev/null | tr -d '[:space:]' || true)
           fi
           echo "mal=${MAL:-08:02}" >> "$GITHUB_OUTPUT"
+          MAX="${{ github.event.inputs.maxvanta }}"
+          echo "maxvanta=${MAX:-335}" >> "$GITHUB_OUTPUT"
       - name: Vänta till måltiden
         id: vanta
         env:
           MAL: ${{ steps.mal.outputs.mal }}
+          MAXVANTA: ${{ steps.mal.outputs.maxvanta }}
         run: |
           python3 - <<'PY'
           import datetime as dt, os, re, time
           from zoneinfo import ZoneInfo
           SE = ZoneInfo("Europe/Stockholm")
-          MAX_VANTA = 335 * 60  # GitHub stoppar jobb efter 6 timmar
+          try:
+              MAX_VANTA = max(3, min(335, int(os.environ.get("MAXVANTA") or 335))) * 60  # GitHub stoppar jobb efter 6 timmar
+          except ValueError:
+              MAX_VANTA = 335 * 60
+          STAFETT = 16 * 3600            # längre än så före måltiden: hoppa över, en senare körning tar det
+          SOV_STAFETT = MAX_VANTA - 120  # väntan innan nästa körning startas
           mal_txt = os.environ.get("MAL") or "08:02"
           if not re.fullmatch(r"\d{1,2}:\d{2}", mal_txt):
               mal_txt = "08:02"
@@ -70,14 +95,30 @@ jobs:
               mal += dt.timedelta(days=1)
           vanta = (mal - nu).total_seconds()
           ut = open(os.environ["GITHUB_OUTPUT"], "a")
-          if vanta > MAX_VANTA:
+          if vanta > STAFETT:
               print(f"Nu {nu:%a %H:%M}, nästa hämtning {mal:%a %H:%M} ({vanta/3600:.1f} h kvar): för tidigt, en senare körning tar den.")
-              ut.write("hoppa=1\n")
+              ut.write("hoppa=1\nstafett=0\n")
+          elif vanta > MAX_VANTA:
+              print(f"Nu {nu:%a %H:%M}, nästa hämtning {mal:%a %H:%M} ({vanta/3600:.1f} h kvar): väntar {SOV_STAFETT/60:.0f} min och startar sedan nästa körning.", flush=True)
+              time.sleep(SOV_STAFETT)
+              ut.write("hoppa=1\nstafett=1\n")
           else:
               print(f"Nu {nu:%a %H:%M}, väntar {vanta/60:.0f} min till {mal:%a %H:%M}.", flush=True)
               time.sleep(vanta)
-              ut.write("hoppa=0\n")
+              ut.write("hoppa=0\nstafett=0\n")
           PY
+      - name: Starta nästa körning (stafett)
+        if: steps.vanta.outputs.stafett == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAL: ${{ steps.mal.outputs.mal }}
+          MAXVANTA: ${{ steps.mal.outputs.maxvanta }}
+        run: |
+          for i in 1 2 3; do
+            gh workflow run morgon.yml -R "${{ github.repository }}" --ref main -f mal="$MAL" -f maxvanta="$MAXVANTA" && exit 0
+            sleep 10
+          done
+          exit 1
       - uses: actions/checkout@v4
         if: steps.vanta.outputs.hoppa == '0'
         with:
