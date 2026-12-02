@@ -40,5 +40,10 @@
  "bank-of-america": {"namn": "Bank of America", "sok": [["en", "\"Bank of America\""]], "yahoo": "BAC", "mfn": null, "ord": ["Bank of America", "BofA"]},
  "epiroc": {"namn": "Epiroc", "sok": [["sv", "\"Epiroc\""], ["en", "\"Epiroc\""]], "yahoo": "EPI-A.ST", "mfn": "epiroc", "ord": ["Epiroc"]},
  "thule": {"namn": "Thule Group", "sok": [["sv", "Thule aktie"], ["sv", "\"Thule Group\""], ["en", "\"Thule Group\""]], "yahoo": "THULE.ST", "mfn": "thule-group", "ord": ["Thule"]},
- "aak": {"namn": "AAK", "sok": [["sv", "\"AAK\" aktie"], ["sv", "AAK fettbolaget"], ["en", "\"AAK AB\""]], "yahoo": "AAK.ST", "mfn": "aak", "ord": ["AAK"]}
+ "aak": {"namn": "AAK", "sok": [["sv", "\"AAK\" aktie"], ["sv", "AAK fettbolaget"], ["en", "\"AAK AB\""]], "yahoo": "AAK.ST", "mfn": "aak", "ord": ["AAK"]},
+ "gubra": {"namn": "Gubra", "sok": [["en", "Gubra"]], "yahoo": "GUBRA.CO", "mfn": null, "ord": ["Gubra"]},
+ "mastercard": {"namn": "Mastercard", "sok": [["en", "Mastercard"]], "yahoo": "MA", "mfn": null, "ord": ["Mastercard"]},
+ "airbnb": {"namn": "Airbnb", "sok": [["en", "Airbnb"]], "yahoo": "ABNB", "mfn": null, "ord": ["Airbnb"]},
+ "netease": {"namn": "NetEase", "sok": [["en", "NetEase"]], "yahoo": "NTES", "mfn": null, "ord": ["NetEase"]},
+ "ubiquiti": {"namn": "Ubiquiti", "sok": [["en", "Ubiquiti"]], "yahoo": "UI", "mfn": null, "ord": ["Ubiquiti"]}
 }
