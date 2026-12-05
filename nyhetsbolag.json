@@ -1,5 +1,5 @@
 {
- "_info": "Bolag som nyheter.py hämtar nyheter för. id = samma id som i bevakningsdatabasen. sok = [[språk, sökfras], ...] för Google News (sv eller en). yahoo = Yahoo-symbol för Yahoo Finance-nyheter (null = ingen). ord = rubriken måste innehålla något av orden (skiftläge spelar ingen roll), annars sorteras nyheten bort (gäller inte MFN). mfn = bolagets sida på mfn.se (svenska bolag som publicerar via MFN, null = ingen; bolag som publicerar via Cision fångas av Google News).",
+ "_info": "Bolag som nyheter.py hämtar nyheter för. id = samma id som i bevakningsdatabasen. sok = [[språk, sökfras], ...] för Google News (sv eller en). yahoo = Yahoo-symbol för Yahoo Finance-nyheter (null = ingen). ord = rubriken måste innehålla något av orden (skiftläge spelar ingen roll), annars sorteras nyheten bort (gäller inte MFN). mfn = bolagets sida på mfn.se (svenska bolag som publicerar via MFN, null = ingen; bolag som publicerar via Cision fångas av Google News). Id marknad (sedan 2026-12-05) = allmänna marknadsnyheter till Marknadsläget i den dagliga körningen: ingen yahoo eller mfn, och ord = breda marknadsord.",
  "abbvie": {"namn": "AbbVie", "sok": [["en", "AbbVie"]], "yahoo": "ABBV", "mfn": null, "ord": ["AbbVie", "ABBV"]},
  "applovin": {"namn": "AppLovin", "sok": [["en", "AppLovin"]], "yahoo": "APP", "mfn": null, "ord": ["AppLovin"]},
  "broadcom": {"namn": "Broadcom", "sok": [["en", "Broadcom AVGO"]], "yahoo": "AVGO", "mfn": null, "ord": ["Broadcom", "AVGO"]},
@@ -46,5 +46,6 @@
  "airbnb": {"namn": "Airbnb", "sok": [["en", "Airbnb"]], "yahoo": "ABNB", "mfn": null, "ord": ["Airbnb"]},
  "netease": {"namn": "NetEase", "sok": [["en", "NetEase"]], "yahoo": "NTES", "mfn": null, "ord": ["NetEase"]},
  "ubiquiti": {"namn": "Ubiquiti", "sok": [["en", "Ubiquiti"]], "yahoo": "UI", "mfn": null, "ord": ["Ubiquiti"]},
- "rvrc": {"namn": "RVRC (RevolutionRace)", "sok": [["sv", "RevolutionRace"], ["sv", "RVRC Group"]], "yahoo": "RVRC.ST", "mfn": "rvrc-holding", "ord": ["RevolutionRace", "Revolution Race", "RVRC"]}
+ "rvrc": {"namn": "RVRC (RevolutionRace)", "sok": [["sv", "RevolutionRace"], ["sv", "RVRC Group"]], "yahoo": "RVRC.ST", "mfn": "rvrc-holding", "ord": ["RevolutionRace", "Revolution Race", "RVRC"]},
+ "marknad": {"namn": "Marknaden", "sok": [["sv", "Stockholmsbörsen"], ["en", "\"Wall Street\""], ["en", "\"stock market today\""]], "yahoo": null, "mfn": null, "ord": ["börs", "OMX", "Wall Street", "stock", "S&P", "Nasdaq", "Dow"]}
 }
