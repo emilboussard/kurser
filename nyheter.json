@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-09T07:02:27Z",
+ "hamtad": "2026-12-09T07:04:04Z",
  "dagar": 5,
  "kallor": "MFN, Yahoo Finance RSS, Google News RSS",
  "bolag": {
@@ -181,8 +181,10 @@
      "tid": "2026-12-09T06:37:23Z",
      "titel": "AppLovin stock: Why the analyst who warned on Nvidia and Jensen Huang is now short",
      "kalla": "Invezz",
-     "lank": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzQ1TERjMWZ1N2xYTmc5WUtBc0lTcExxZkpZS0w1WDk1V1hEMTRfbGNLZkNDVXVWeHVEcFlwV2c4LW5hQ1hoTXlPbVZicTRhVkF6WktGZWVwakIyNDJXdFlfRzViclpHQVM4WEtRLTAteC1HTGNvck1LU2ZfWHFtY0NfSzhKdGh6YUQwR19QTUFtdDQ0RXlXNFJxTmVid3NTTVJYUGVnazhETWp4alVpbmlMYkZZbGNUV1lzdg?oc=5",
-     "fran": "google-en"
+     "lank": "https://invezz.com/pk/news/2026/12/09/applovin-stock-why-the-analyst-who-warned-on-nvidia-and-jensen-huang-is-now-short/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzQ1TERjMWZ1N2xYTmc5WUtBc0lTcExxZkpZS0w1WDk1V1hEMTRfbGNLZkNDVXVWeHVEcFlwV2c4LW5hQ1hoTXlPbVZicTRhVkF6WktGZWVwakIyNDJXdFlfRzViclpHQVM4WEtRLTAteC1HTGNvck1LU2ZfWHFtY0NfSzhKdGh6YUQwR19QTUFtdDQ0RXlXNFJxTmVid3NTTVJYUGVnazhETWp4alVpbmlMYkZZbGNUV1lzdg?oc=5",
+     "utdrag": "AppLovin stock continued rising, reaching its highest level since July 16, continuing an uptrend that started after its last earnings report. This score is generated through AI-driven analysis of the article's content. Buy APP put spread (e.g., long 1–3 month ATM puts, short lower-strike puts) to monetize a gap-fill and sentiment unwind. The article flags an up-gap after earnings and a potential retreat toward ~$200 as the market digests the Culper findings. Options capture the timing risk: even if fundamentals don’t break immediately, the stock can drop fast on credibility shocks."
     },
     {
      "tid": "2026-12-09T05:36:18Z",
@@ -334,6 +336,15 @@
    "fel": {},
    "nyheter": [
     {
+     "tid": "2026-12-09T06:48:11Z",
+     "titel": "MU Stock $665: Micron Waits on Broadcom and the Fed",
+     "kalla": "FinanceFeeds",
+     "lank": "https://financefeeds.com/micron-mu-stock-665-wednesday-broadcom-results-tonight-fed-decision-bull-760-bear-601/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVkwOENkRTRqaHNnYnVzNVVZLTZzX0l3c21zal9xM19LM1k3VnQ2bVVkRV90cTJuNWVkYTY1UkM3NXVqdmp6YUpiZjZkSWg3Y3VuNWNGMG5qVGpRdnBxZVU4d3hZcnM0U3BGNmt3SUdNVkJUMC1TYnhxQjJTV1hBZlhjZlFibUxJak0xYTF1WXE4ckMtZUhsNkVGQXJlZjRVRVJZUGJZT3dPaWhBbDVfbQ?oc=5",
+     "utdrag": "Micron stock closed at $665.15 on 8 December, its second drop since Bernstein's downgrade. Broadcom reports tonight, the Fed decides at 2pm ET, MU reports 17 December. Bull $760, bear $601. Updated 9 December 2026. Micron (Nasdaq: MU) closed at $665.15 on Tuesday 8 December, down 1.91 percent, and was quoted at $658.28 at the end of the after-hours session (StockAnalysis). It was the second loss in a row after Bernstein’s downgrade. Today brings the Fed at 2:00 p.m. ET and Broadcom’s results after the close, eight days before Micron reports on 17 December. Verdict: chip stocks faded on Tuesday while software led, so tonight’s AI read-through matters more than usual."
+    },
+    {
      "tid": "2026-12-09T05:30:00Z",
      "titel": "Fed Decision, Broadcom and Adobe Earnings Tonight",
      "kalla": "Gotrade",
@@ -355,8 +366,19 @@
      "tid": "2026-12-09T03:22:53Z",
      "titel": "Broadcom earnings put AI spending back in focus",
      "kalla": "FXStreet",
-     "lank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnVzY2NDUVMtNzBwNVlIM1lyLWRJNzR4NDktUGtqOEk1RmFuWUlSZkFjWk5fTVZ4d3JFeXVlRlBXeU5UMmJIbUV4dkljZGRxa2RaR0dJQlhJeXNGQzZrU2VoZThJc21EZE5sWkI0TDVOS2pHRnotN2g4YTludF96QzRFRXprR1hacmZOdWI5VVFDY2xm?oc=5",
-     "fran": "google-en"
+     "lank": "https://www.fxstreet.com/news/broadcom-earnings-put-ai-spending-back-in-focus-202612090322",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnVzY2NDUVMtNzBwNVlIM1lyLWRJNzR4NDktUGtqOEk1RmFuWUlSZkFjWk5fTVZ4d3JFeXVlRlBXeU5UMmJIbUV4dkljZGRxa2RaR0dJQlhJeXNGQzZrU2VoZThJc21EZE5sWkI0TDVOS2pHRnotN2g4YTludF96QzRFRXprR1hacmZOdWI5VVFDY2xm?oc=5",
+     "utdrag": ""
+    },
+    {
+     "tid": "2026-12-08T22:52:07Z",
+     "titel": "What to watch Wednesday, Dec. 9: Fed decision, Nvidia 10-Q, Broadcom, Adobe",
+     "kalla": "MLQ.ai",
+     "lank": "https://mlq.ai/news/what-to-watch-wednesday-dec-9-fed-decision-nvidia-10-q-broadcom-adobe/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1lRRktMbUhPZFlEMTdPRUIyZzVoNWhZemtJU0ZER3NwX09sOFQ0alhGdzlTa0wtMFN1NjE4c3E1T2cyLUJEM1ptbjN6Z3p3TlJmb0h1V19oQ2RVa1hHWWhaREVEcWdDU0F4ZVZjNnBPcDU1VXE1VGRGajk5ME9YSzRFQmNFeDRHOUZuTnR3VzBONTVt?oc=5",
+     "utdrag": ""
     },
     {
      "tid": "2026-12-08T21:30:00Z",
@@ -469,20 +491,6 @@
      "kalla": "Seeking Alpha",
      "lank": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0txRDZkMkxReUxFRVFHNkg5MVNiSVcxZGcwUTVEaUR1cWNVM0NBZlVnSXh4dGdhRTRBYUY5U0g5WkMyTXN3d1M4SURtWWdTcW1JNERELTM2bi0tcDJMQ1pEUDhmdWlxemlQZEUxNmU0YTYzeV9JZDBRS1hZcjZrbWYzOElPZk9fVEpyMGhtX3lOdnM3dmE0aHhJcXB6YkJtRHpuT2N3?oc=5",
      "fran": "google-en"
-    },
-    {
-     "tid": "2026-12-08T16:36:09Z",
-     "titel": "Will Broadcom earnings report help Nasdaq to rebound? 🔼 AI sector in focus",
-     "kalla": "XTB.com",
-     "lank": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkJYeXM2QkV4WE5jUXlfZHdCS1hiam5kN3FIbXd6VjhWbjlRNjl5VFFTaWZkOHNhdnFsMDRycV9kNUhLa3VwLU1zMG9ETXBoZ21BelhiZ284S1NyNjNkVElKYzZ1OW5kd242UHJLV2pySEFpNlJRWXduV1U3YThmdVB2LTBnVnRRR1QwQjRTdWZkLTZsOFpVMVhoYjFmeFNSa1k3QUF4VUFDUnhXZVNNemhGWXBkTVloV0N4Y01CSGh1bHdONjFDZg?oc=5",
-     "fran": "google-en"
-    },
-    {
-     "tid": "2026-12-08T16:06:57Z",
-     "titel": "Zacks Investment Ideas feature highlights: Broadcom, Adobe and Ciena",
-     "kalla": "The Globe and Mail",
-     "lank": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeGZiZUw0dmxFQndfQ0hGYVlGaWVCV1BGeHVqVHp1X1ZhRjhELUp1cGFXZjhMOWJ3S2htUnVOQUN0SWo4a0F6VU5TQkd1dG9GOUFqNzhzTWowVDdLMFNfd0xaUWN5VWF2ZktfUmpJUzlxWnV2dnJMaEd6TmJ6NVlzZ1pTOVd1X2JZaHl2MDN2SHQ2TkZrVzU1aWdTVk5MTVc3WkNrS2NTY01BdVl3a2x4eWhLRnJwUmFRQnNlNHdjRWlpWkNPNE1uNjhZQU1tMEpjRUcwRlI0TXY2M1Y0MUV0dGRVNHR6Zw?oc=5",
-     "fran": "google-en"
     }
    ]
   },
@@ -490,7 +498,7 @@
    "namn": "Celestica",
    "antal": {
     "yahoo": 8,
-    "google-en": 34
+    "google-en": 35
    },
    "fel": {},
    "nyheter": [
@@ -830,10 +838,8 @@
      "tid": "2026-12-09T07:01:00Z",
      "titel": "CrowdStrike Stock News: Price Target Hikes Lift CRWD as Fed Decision Nears",
      "kalla": "FXLeaders",
-     "lank": "https://www.fxleaders.com/news/2026/12/09/crowdstrike-stock-price-target-hikes-fed-decision/",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjJ5MHlsZWtuY2UyQ0pzc25NN0MxTnNfQ0NmNnZhUmFINlNfLXlMejYyU2FjaTktZG1wMHRPbXd0aEp4c1FVWDRYWlloSjd5QjhyMlJJWXdjTFk4SXFISDMzWUZuN2JmX1V0dlpUU0lMSEVyNjVGTWFfUm9CdWNtNHQ4R3lEX19KWXJIeng1TFg3S0stUDBV?oc=5",
-     "utdrag": "CrowdStrike (NASDAQ: CRWD) closed at $255.00 with +3.9% gains yesterday and is trading near $251.89 in overnight trading. The stock was down by -8.17% in the previous session and closed at $245.47. The gains came after multiple Wall Street analysts raised their price targets on CRWD. Today, the market cap of CRWD is at $263 B. The main supporting fundamental for CrowdStrike was the fresh round of price target hikes this week. Currently, the price target by Piper Sandler was raised to $300 level from $240 level. Whereas, Wedbush and Mizuho also upgraded their targets to $300 level from $250 level and $260 level respectively."
+     "lank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjJ5MHlsZWtuY2UyQ0pzc25NN0MxTnNfQ0NmNnZhUmFINlNfLXlMejYyU2FjaTktZG1wMHRPbXd0aEp4c1FVWDRYWlloSjd5QjhyMlJJWXdjTFk4SXFISDMzWUZuN2JmX1V0dlpUU0lMSEVyNjVGTWFfUm9CdWNtNHQ4R3lEX19KWXJIeng1TFg3S0stUDBV?oc=5",
+     "fran": "google-en"
     },
     {
      "tid": "2026-12-09T05:58:55Z",
@@ -1104,22 +1110,13 @@
      "utdrag": ""
     },
     {
-     "tid": "2026-12-09T04:24:29Z",
-     "titel": "Grid Expansion: Siemens Energy, NU E Power and Micron Technology Could Benefit from AI's Growing Demand for Electricity and Memory",
-     "kalla": "Stockhouse",
-     "lank": "https://stockhouse.com/opinion/contributors/2026/12/08/grid-expansion-siemens-energy-nu-e-power-and-micron-technology-could-benefit",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTkNTRzZRZnI1TXNTc25VS1hDaENQdERrU01Ddmo1WUI0TGF2WGZpeWpUSGczcmxKTjlQc1NTRUtnaG1pVDlxbkdxZldPV0pya0hJZExMaHpXZjQxSHNoWWdOUkFvWm1LRllqa1h3dDJzZkZ4SFJvNlN0SWRjeGFHdVZ0emxWVURvY0ZMbmg1Z3dHTm9CSzZmWlZITmtkU3ZCWGdtTlBocFQzOGtqdGNIcmc1UlZtZndnX1BDYUg0ODFKdExaSWR0akVocw?oc=5",
-     "utdrag": ""
-    },
-    {
      "tid": "2026-12-09T02:36:58Z",
      "titel": "Down 46% From Its High, Micron Faces a Decisive Test in Q1 Earnings",
      "kalla": "NAI500",
      "lank": "https://nai500.com/blog/2026/12/down-46-from-its-high-micron-faces-a-decisive-test-in-q1-earnings/",
      "fran": "google-en",
      "glank": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHpybG9yT1F5azgzWFB3Ul81UE1fOEZmOXY5SEhacXp1R1RqM05XMUhLU2c5T1FaTnBSVW9wRUlxbnBZTm81QnJJMmt2X3dEV190RDVqOTVSSE8xQ1U0RTY4aEJZN0hLRE5LcnFvUUN3aFFLSUduTnBBVS12YURERkZJSHAwcjlyUWhPSDlJVWdScW9SUGJuVWdnVFlISHM?oc=5",
-     "utdrag": "As of December 8, 2026, shares of memory chip giant Micron Technology (MU) have fallen about 46% from their intra-year high of $1,255, last trading at $665.15. Against a backdrop of political scrutiny over data center construction, rising concerns about Nvidia’s corporate governance, and mounting doubts that memory chip prices are nearing a cyclical peak, Micron’s fiscal first-quarter 2027 earnings report, due December 17, could be a key node for a stock re-rating. First Phosphate is a mineral development company fully dedicated to extracting and purifying phosphate for the production of cathode active material for the Lithium Iron Phosphate (“LFP”) battery industry."
+     "utdrag": "As of December 8, 2026, shares of memory chip giant Micron Technology (MU) have fallen about 46% from their intra-year high of $1,255, last trading at $665.15. Against a backdrop of political scrutiny over data center construction, rising concerns about Nvidia’s corporate governance, and mounting doubts that memory chip prices are nearing a cyclical peak, Micron’s fiscal first-quarter 2027 earnings report, due December 17, could be a key node for a stock re-rating. Unlocking Canada’s next source of critical strategic minerals."
     },
     {
      "tid": "2026-12-09T01:05:00Z",
@@ -1138,15 +1135,6 @@
      "fran": "google-en",
      "glank": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMTN4OWRaX3dldHUxTGVxdVMtLTByR3M5UmFQdmx5RWV3OHpJVHV3YXNtZTJhaEU4TmZSSWVhWWEtalA1aDMzWHFYMFlIY2doc1BqS3hyZmp6bEhZT3BDVFZvMzJQNHpvTFliLS1yMm41S0ZncHdlQTZULU1ZdWtHVjNvNzhlcnotdWdDbVdnTFZJQkJSTUE?oc=5",
      "utdrag": "According to educators paid by Micron to host forums and visit classrooms with advice about how to get in the job pipeline, students need to be open to STEM, willing to fail, and inclined to problem-solving and teamwork."
-    },
-    {
-     "tid": "2026-12-08T22:45:30Z",
-     "titel": "Micron Technology Options Spot-On: On December 8th, 610.06K Contracts Were Traded, With 3.83 Million Open Interest",
-     "kalla": "Moomoo",
-     "lank": "https://www.moomoo.com/news/post/1007029515/micron-technology-options-spot-on-on-december-8th-610-06k",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMk15NUtZWkt3TThBXy1nTjVKZ1ZHdm5OamFxa2hTbjVXaHJyNnd6N3FUWGJnOUNjWU9uTFR4WFVUNTkzNU41RDhuTUxHZnR4NUs0bjNYRDJvVU1Xc04zY29GU1d5cmZJUXo3Xy1SNnpxY0VfSkNrTnR5Zno0eE5jN0tvMnkxRWpjRGtjY3BmN1NvaDYzbk9aaXY1SnY3WXVkSE9F?oc=5",
-     "utdrag": ""
     },
     {
      "tid": "2026-12-08T22:26:00Z",
@@ -1253,6 +1241,21 @@
      "kalla": "TradingView",
      "lank": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMEt3SHFnb09QWkQtdzZVWGlIa2xOa19iTkk0Qy0xU0F4dWdJQzc3MnVEbXA3eDNyT2J2SnpTS1dhdW8tVjdKZk9GLUM4MjVWQk13UjB2eDRVRXBJZVV2ZjA5MTNiQXdGWk9tTWVSemk5Yy0xZVp2SmF2QVFKUjdRY2R3YlpFb2lDNm9Wd1I2R2Vua252V0FfbVJJQkdXeEFlQ3lLY3E5dWRSdkJXVkpyMnc2UEc4bUpaWXF1X3FZQVhpYTZ0eWZZY2FoNnI2NnZjUk5maXZaSE0?oc=5",
      "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T16:40:00Z",
+     "titel": "Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive",
+     "kalla": "Seeking Alpha",
+     "lank": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTUV6dENLdmVzLTR3SS0wd0o5cUJFUGZDOVdHcG5CTkJkNXdoSmpvYXJQdEJ2M2JHTzJSZm5iXzVpeF9IVWN5UlBpM1EwbU5hY3ZqSDRzLTdEZzBBa3FHTjU3T3BkRkhDMWk5VFc5Nl9MbnB0YlFhMkVGZGw4OXg5Mko3ZnNORkFYU3BFVU1DZ20wai1UNUdTODB4UlBkZHlncEU3RmtpUGZ6dVZ4VUhMY1kzVmtyNkVyaTRtR1RNSzByNUU?oc=5",
+     "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T16:18:10Z",
+     "titel": "Micron Turned $1,000 Into $39,047 in 10 Years, Even After Falling 40% Since June",
+     "kalla": "Yahoo Finance",
+     "lank": "https://www.tikr.com/blog/micron-turned-1000-into-39047-in-10-years-even-after-falling-40-since-june?ref=yahoofinance&tlnk=yf-261208-m5wggh9m&.tsrc=rss",
+     "fran": "yahoo",
+     "utdrag": "Most of it came in one very good year @Kittipong Jirasukhanont from PhonlamaiPhoto's Images via Canva, @Jakub Pabis from Pexels via Canva Micron Technology (MU) sits 40% below its June high, and $1,000 put into the stock 10 years ago is still worth $39,047. Most of that came from one memory price spike, which the market now treats as a peak. SK hynix (SKHY) and Sandisk (SNDK) are priced the same way. Memory makers are paying for new fabs, filled with tools from suppliers like Lam Research (LRCX), and that supply could end the shortage around 2028. At $18.79 a share 10 years ago, $1,000 bought about 53 shares, and at today’s $733.69 that’s 39x the money."
     }
    ]
   },
@@ -1406,15 +1409,6 @@
      "utdrag": "Investors sold the biggest technology stocks, bought the biggest losers too. BREAKING: Futures Fall With Fed Rate Hike, Nvidia News Ahead The stock market wilted again in November after a summer run to record highs, but retail investors bought the dip — or the crater, if you will — in Nvidia stock, new data shows. \"Nvidia (NVDA) was the most heavily net-bought stock by a wide margin,\" said Joe Mazzola, trading strategist at Charles Schwab (SCHW), in the stock brokerage company's… 10:10 AM ET Software stocks led the Nasdaq higher in the stock market Tuesday as investors prepared for a rate hike by the... 10:10 AM ET Software stocks led the Nasdaq higher in the stock market..."
     },
     {
-     "tid": "2026-12-08T23:04:15Z",
-     "titel": "NVIDIA Corporation (NVDA) stock price, news, quote and history",
-     "kalla": "Yahoo Finance UK",
-     "lank": "https://uk.finance.yahoo.com/quote/NVDA/",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
-     "utdrag": "Find the latest NVIDIA Corporation (NVDA) stock quote, history, news and other vital information to help you with your stock trading and investing. This price reflects trading activity during the overnight session on the Blue Ocean ATS, available 8 p.m. to 4 a.m. ET, Sunday through Thursday, when regular markets are closed. NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments."
-    },
-    {
      "tid": "2026-12-08T23:00:02Z",
      "titel": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
      "kalla": "The Motley Fool",
@@ -1442,6 +1436,13 @@
      "titel": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
      "kalla": "Yahoo Finance",
      "lank": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
+     "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T20:16:00Z",
+     "titel": "Nvidia Wavers As CEO Huang Heads For 'Classified' Testimony. Is Nvidia Stock A Buy Now?",
+     "kalla": "Investor's Business Daily",
+     "lank": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQVJKaHI2LThONVM2NnRhQ2xNclg5aWhNYXBFdTBhZEJoY1NkbkxlODhCaC1RUmVxR0RldzczSG84ZE5lZExMNHdROEVnR3pmOTJ5bHZRaXVvOFRhTk9EcGozQnA0VGY5YjV2SDZpUDN5TFRQNFZwTFVEbTJ2RXVoX193bnFZaGNO?oc=5",
      "fran": "google-en"
     }
    ]
@@ -1511,17 +1512,17 @@
      "tid": "2026-12-09T03:15:00Z",
      "titel": "Palantir (PLTR) Stock Is Trending Overnight: Here's What You Should Know",
      "kalla": "TradingView",
-     "lank": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjFJMzhxOU1FblhyQjhwLXF6a1RLZDBYbTFZclFvZk9mMUhGX2JpdlRVNWZDZGFETlJTbHpzeDhWM2IwanBvSlhNdjRIZDBSR0JYQllXSFRncndRWDZxaDNMMWZLb2o5WWxNSVRabGpvNVVrOG9HdFJSX1VmbWxBY1dHck5BYV94aWl6eHNSOHNxM0lXdHJIZ0t3LTVEWFltYmZlaGV2WFcyQTdYdGtkUUR1UFdxeTNxcHRxcmI1M1hCYmg4anU4?oc=5",
-     "fran": "google-en"
+     "lank": "https://www.tradingview.com/news/benzinga:e44e27240094b:0-palantir-pltr-stock-is-trending-overnight-here-s-what-you-should-know/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjFJMzhxOU1FblhyQjhwLXF6a1RLZDBYbTFZclFvZk9mMUhGX2JpdlRVNWZDZGFETlJTbHpzeDhWM2IwanBvSlhNdjRIZDBSR0JYQllXSFRncndRWDZxaDNMMWZLb2o5WWxNSVRabGpvNVVrOG9HdFJSX1VmbWxBY1dHck5BYV94aWl6eHNSOHNxM0lXdHJIZ0t3LTVEWFltYmZlaGV2WFcyQTdYdGtkUUR1UFdxeTNxcHRxcmI1M1hCYmg4anU4?oc=5",
+     "utdrag": "Palantir Technologies Inc. NASDAQ:PLTR stock is trending on Tuesday night.Shares of the Alex Karp-led, Florida-based software company edged 1.32% lower to $181.99 in overnight trading on Tuesday.In the regular session, PLTR closed at $184.42, up 3.86%, according to Benzinga Pro data.Wall Street ETF… Palantir Technologies Inc. PLTR stock is trending on Tuesday night. Shares of the Alex Karp-led, Florida-based software company edged 1.32% lower to $181.99 in overnight trading on Tuesday. In the regular session, PLTR closed at $184.42, up 3.86%, according to Benzinga Pro data."
     },
     {
      "tid": "2026-12-09T03:00:00Z",
      "titel": "Palantir Stock (PLTR) Rises 3.9% as Software Stocks Rebound (Dec 8)",
      "kalla": "Gotrade",
-     "lank": "https://www.heygotrade.com/en/news/palantir-pltr-stock-news-december-9-2026/",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdm1CYVR5dk1PQWUxWC1LVkgxNXVCRDJkbmIyM21OMDBjNThHNEdxZFBmck92ZlJIbFVpcUlUZEdsdzJRbnN3Yjd4TERnLWxqb3pqVDVEOVEzWXJubmc2OElTdHZwRnNlcHN4dEo1ZzBFS1Z5OUw3RGVwN0dkX0UwNGZn?oc=5",
-     "utdrag": "PLTR closed at $184.42 on Dec 8, 2026, up 3.86%, as software stocks rebounded after two sessions of tech losses. What moved Palantir stock. Gotrade News - In the latest Palantir stock news, Palantir (PLTR) closed at $184.42 on Tuesday, December 8, 2026, up $6.86 (+3.86%) from the previous close of $177.56. Palantir stock rose alongside a rebound in software shares, and none of the reports reviewed for this article named a company-specific trigger for the session. Regular-session close on Tuesday, December 8, 2026, 4:00 p.m. New York time. Data: Massive. 52-week range: daily highs and lows since December 9, 2025. 10-year Treasury yield: U.S. Treasury daily par yield curve for the same date."
+     "lank": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdm1CYVR5dk1PQWUxWC1LVkgxNXVCRDJkbmIyM21OMDBjNThHNEdxZFBmck92ZlJIbFVpcUlUZEdsdzJRbnN3Yjd4TERnLWxqb3pqVDVEOVEzWXJubmc2OElTdHZwRnNlcHN4dEo1ZzBFS1Z5OUw3RGVwN0dkX0UwNGZn?oc=5",
+     "fran": "google-en"
     },
     {
      "tid": "2026-12-09T02:52:21Z",
@@ -1626,7 +1627,7 @@
     "mfn": 1,
     "yahoo": 1,
     "google-sv": 2,
-    "google-en": 5
+    "google-en": 4
    },
    "fel": {},
    "nyheter": [
@@ -1649,13 +1650,6 @@
      "titel": "Smart Eye Wins OMS Deal for 46 Car Models with Global OEM",
      "kalla": "Autocar Professional",
      "lank": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1V4WUdXSHU0WTU0Nmd0V3pxTHpRcm9sYkdxamdXMnUxb3Y0Uk5SVmdiWjVxVDBTTmxXRTQ3VEF4b0tCZWtGM1FscVpWRHJUOXpDc250YXVaQVBPdm9henlDeE85Yk92d3ltR1lCeG5ucWtBM2E1emVPVkxFekphY0NiajJrR2h3bi1aZ3JaaGFvLWFKQlllWEc0Z9IBowFBVV95cUxQeGZxRzFQc1lfMVp5VWhUZk8xWWFRT3dRQUR6d1lzeXk5N2d3eDVHU0hOSmw5eTRWdzk5T3l2OXU4SkViYi1mQnZ0NHdlVVN3N3dXVGp0cFZXWFBwMGpGUXZqUWkzaHRCZnRxaEx4VzNUa2ZyZlJPOW1mV1ZnME9TVEJ2T3ZKdHFMRlVvMEdvYkZPcWFsZDY2WWlxLTJqU2ZkWUI0?oc=5",
-     "fran": "google-en"
-    },
-    {
-     "tid": "2026-12-08T11:44:08Z",
-     "titel": "Smart Eye Selected for OMS Software Across 46 Car Models",
-     "kalla": "TipRanks",
-     "lank": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjRCZkU0Y3J3TmdqeTM5V01hMm9hU0pKelMzQU1HdmhDQmczZ2RmcW16WFZnUEtFTk11S3MwWS1PSUNnWWhQVUpJNGl1OGJNSnlsU3I5eDlCNWdwYU9FMXYwRUg5bnpqT1lpNmViZnFadUlDdGJHSFJSNWJXVGdqanpBWTdtUlZNdW9ZWDAyUmMxRDhTSGk3c2p0WTVtMnc0NmpJUlhTdEZzLWx6?oc=5",
      "fran": "google-en"
     },
     {
@@ -1871,15 +1865,6 @@
      "utdrag": "Chasing a $12,000 dividend check from two household-name stocks sounds simple until the price tag shows up. One company keeps raising its payout while the other has frozen it and is preparing a breakup, and that split changes who gets the better deal. This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. An annual dividend stream of $12,000 covers a meaningful slice of the fixed costs most retirees carry. Two established consumer names can produce that income, but at today’s prices, they require more capital than many investors expect."
     },
     {
-     "tid": "2026-12-08T04:46:52Z",
-     "titel": "Sysco Corporation (SYY) Stock Price, News, Quote & History",
-     "kalla": "Yahoo! Finance Canada",
-     "lank": "https://ca.finance.yahoo.com/quote/SYY/",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xTHUzRlV1YXo4X3FNMlhzNUE0SEpTc01ySFdjSzZzbFE2R09KNkQzZ3BPdm9aazFuZ3Y0QlRNYVJNeFBEbGE2c3MzWnF0cENu?oc=5",
-     "utdrag": "Find the latest Sysco Corporation (SYY) stock quote, history, news and other vital information to help you with your stock trading and investing. Sysco Corporation, through its subsidiaries, engages in the sale, marketing, and distribution of food and related products to restaurants, healthcare and educational facilities, lodging establishments, and other foodservice customers. It operates through U.S. Foodservice Operations, International Foodservice Operations, SYGMA, and Other segments."
-    },
-    {
      "tid": "2026-12-08T00:29:22Z",
      "titel": "Sysco Corp (SYY) Director Sheila Talton Sells 2,797 Shares",
      "kalla": "GuruFocus",
@@ -1896,6 +1881,15 @@
      "fran": "google-en",
      "glank": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3ozVk5xd0FCYzBZQzh6RWIyQnlyRTJfa1lHZjdjMS1xVl9TS2lBdjdla3Y5M2Z2UlMxeHQxVXlVNHNpVndPR1dNYUJHMWtxd3ZFakF0X3B3Qy1XYW5uTElUMnVmVm0xdG1TWjNoallQWHY1SzR2R2E3TEFOb1RPWG94MkZtcEM2V2tSQUNYeWZhTXk4QUoteEhxUDJVbW56a2V3NktsdC1jTmNpNllVUEhneFp3Mlk3Yi1FTGZ0RQ?oc=5",
      "utdrag": "Sysco Corporation (NYSE:SYY - Get Free Report) Director Sheila Talton sold 2,797 shares of the firm's stock in a transaction that occurred on Friday, December 4th. The stock was sold at an average price of $83.38, for a total value of $233,213.86. Following the sale, the director directly owned 13,182 shares of the company's stock, valued at $1,099,115.16. This represents a 17.50% decrease in their position. The transaction was disclosed in a document filed with the Securities & Exchange Commission, which can be accessed through this hyperlink."
+    },
+    {
+     "tid": "2026-12-07T19:18:26Z",
+     "titel": "Sysco Corporation (SYY) Stock Price, News, Quote & History",
+     "kalla": "Yahoo! Finance Canada",
+     "lank": "https://ca.finance.yahoo.com/quote/SYY/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xTHUzRlV1YXo4X3FNMlhzNUE0SEpTc01ySFdjSzZzbFE2R09KNkQzZ3BPdm9aazFuZ3Y0QlRNYVJNeFBEbGE2c3MzWnF0cENu?oc=5",
+     "utdrag": "Find the latest Sysco Corporation (SYY) stock quote, history, news and other vital information to help you with your stock trading and investing. Sysco Corporation, through its subsidiaries, engages in the sale, marketing, and distribution of food and related products to restaurants, healthcare and educational facilities, lodging establishments, and other foodservice customers. It operates through U.S. Foodservice Operations, International Foodservice Operations, SYGMA, and Other segments."
     },
     {
      "tid": "2026-12-07T18:01:52Z",
@@ -1994,6 +1988,15 @@
      "utdrag": "The US Congress is moving to tighten export controls aimed at limiting China’s access to advanced artificial intelligence chips and related equipment. Bloomberg reported on December 8 that the US House included three chip-export control bills in the final version of the National Defense Authorization Act, or NDAA: the AI Overwatch Act, the Chip Security Act and the Match Act. The measures stand to pass Congress within days. The push for tougher restrictions accelerated after Nvidia Chief Executive Officer Jensen Huang’s congressional hearing last week. Lawmakers from both parties pressed Huang over whether he had been involved in indirect shipments of advanced chips to China."
     },
     {
+     "tid": "2026-12-09T02:58:59Z",
+     "titel": "ASML Apr 2027 2520.000 put (ASML270416P02520000) interactive stock chart",
+     "kalla": "Yahoo Finance UK",
+     "lank": "https://uk.finance.yahoo.com/quote/ASML270416P02520000/chart/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jRHZ2ZGRIUXJ5SXh4QXNPTmFwVDFPajVWekFnTHlzUHZUbk5PbE1TZmtTUy1wVFhJVHdoRnNDdy1jSjBVa0pXeENfZmlMc3lfMHBjWi0wZjhWQlVkZXJ6S3VZSFhOb1hpZmRpWkVB?oc=5",
+     "utdrag": "Interactive chart for ASML Apr 2027 2520.000 put (ASML270416P02520000) – analyse all of the data with a huge range of indicators."
+    },
+    {
      "tid": "2026-12-09T02:46:09Z",
      "titel": "ASML Jan 2027 1330.000 put (ASML270108P01330000) stock historical prices and data",
      "kalla": "Yahoo Finance Australia",
@@ -2012,15 +2015,6 @@
      "utdrag": "Interactive chart for ASML Dec 2026 1030.000 call (ASML261224C01030000) – analyse all of the data with a huge range of indicators."
     },
     {
-     "tid": "2026-12-09T00:36:28Z",
-     "titel": "ASML Dec 2026 1180.000 call (ASML261211C01180000) Interactive Stock Chart - Yahoo Finance",
-     "kalla": "Yahoo! Finance Canada",
-     "lank": "https://ca.finance.yahoo.com/quote/ASML261211C01180000/chart/",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96ZGR1SktQTVNzeUhUYTVnREJqSlhWdk53N1RiaVRBUzduRVlUVUJEMTBhbUhkTjYxOUQ2RWNwZmpvN1hPUEU2OV82OWxIWElZZ2FrZVlnenRKY0VqMWdlM0tKNWtCWTUwNFY3VUh3?oc=5",
-     "utdrag": "Interactive Chart for ASML Dec 2026 1180.000 call (ASML261211C01180000), analyze all the data with a huge range of indicators."
-    },
-    {
      "tid": "2026-12-09T00:12:00Z",
      "titel": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
      "kalla": "Bloomberg",
@@ -2037,13 +2031,6 @@
      "fran": "google-en",
      "glank": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5NHRQczY0Z2Y0QUFXNVJwSWhldHYzMDV3Tml5MVhaZXpVQWpsSW5BajBEM1NiS1pjWlJfOXpvSmJFbUZjeFRVZDJuRUI4TFFIM0NGam01Z0hEMWRxbXltNk1LMFJ1aVFGOHhBYWtB?oc=5",
      "utdrag": "Interactive chart for ASML Jan 2027 1390.000 call (ASML270108C01390000) – analyse all of the data with a huge range of indicators."
-    },
-    {
-     "tid": "2026-12-08T21:57:58Z",
-     "titel": "ASML Dec 2026 1650.000 put (ASML261211P01650000) Interactive Stock Chart - Yahoo Finance",
-     "kalla": "Yahoo! Finance Canada",
-     "lank": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5U25hRlp6VE00MXVZMW5vdEJpYkFSZm9EVldzZENwNE9qdGM4M0tXN2JhSHI4bC1PMlJhMGNzSWFiVFM0UEtCcjB0ZXEybEdQZlpXM1Ixc2pLU3hlTXJyZ2ZCTjM0SGp2endPdjln?oc=5",
-     "fran": "google-en"
     },
     {
      "tid": "2026-12-08T21:02:39Z",
@@ -2069,10 +2056,10 @@
      "fran": "google-en"
     },
     {
-     "tid": "2026-12-08T18:09:00Z",
-     "titel": "ASML (NASDAQ: ASML) Stock Trades At A Cheaper Forward Multiple Than Apple (NASDAQ: AAPL) And Carries Less Regulatory Baggage Heading Into 2027",
-     "kalla": "Foreign Policy Journal",
-     "lank": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNzhNcjB4MFpZemZaWG9VNDJKMnp3dll0cFNWSC1MRHlIMmhyNFlFYlVvZmpUM3hFeV9LM1lVOVpMRlo3aWNuOEVLRTFsZHpSbFQ5RGI2VTVqZjFrWW9ibWJSbTR1OXdJR09FRVJKT2QzcVZoYk9RQXRvVlRqMUV6czE3cDNxWWYxT1p3ZURzZ2w0a2pnWEtud3RPNF9wQ0d0aC1MZW1adHQwT1hzXzgwbl9FM1A2cFpFaS1jdGFhM202VWlZaDBHMmxQRVk5NmR0WkFVSkR6andmUm4zQmdlOGNISlVTWUo1QTliUGJ5Wl8yQzQ5aXZSR0FoZF9oZTJyRjBvc2JZMmdhUXVOQm1tbEhrMA?oc=5",
+     "tid": "2026-12-08T17:00:57Z",
+     "titel": "ASML Apr 2027 960.000 put (ASML270416P00960000) Interactive Stock Chart - Yahoo Finance",
+     "kalla": "Yahoo! Finance Canada",
+     "lank": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MVUpkR3gyS0hIbm4wNVRPVW9oMXR6dVpSNTdBSDdCTFdBZ1ZiQUhCbnlGamhPUVdSWkFpaUQ4cm1pS29aRTZEQ2dac2lfeFhoODdSUWRGUkYxVlNBYnBMQTZ6eUxzN0MyYUdnT2Vn?oc=5",
      "fran": "google-en"
     },
     {
@@ -2080,6 +2067,13 @@
      "titel": "ASML Jan 2027 1335.000 call (ASML270108C01335000) Stock Historical Prices & Data - Yahoo Finance",
      "kalla": "Yahoo! Finance Canada",
      "lank": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aWHNUZVVQem1vR3JTdlIwWGJsbEU0b2RRX2NTWm1oMmtFT0ZtOWFiRkZiQ3k1YlN3SDBuMjhhbEJpSGlVZDlHNFV1bGt4dHpKS3BBenhkNzFlUW0yR3BJV002NTlrR3QzNUg4ZVphWl8?oc=5",
+     "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T16:07:00Z",
+     "titel": "STMicroelectronics shares fall 1% and drop 2.5% over seven days, ASML rises",
+     "kalla": "Idéal Investisseur",
+     "lank": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDYzdDZhbnpJckRkaVJJV0c5R1RyN2tUdFFpaURjdkVlOFhTTDEyS2tIcTlHTWxmWkg5SUotbllkV1lxMHd5VU9RZ3BodWV2WllFUlBGYUtkeHdERjJFSHhnMGxPeGN3cWI5bDRMMVhxcDhYWUh6VFhJTlJSZVd4emplanpwRHZxdkNWa2tTZmpJMFFSeXdxRDZhZGlYbDluMDBUZnZxbFN0RmFOb3k5V3F6SzNfVk1JdndBNmJReloyUWE5alNIcTBMOA?oc=5",
      "fran": "google-en"
     },
     {
@@ -2094,13 +2088,6 @@
      "titel": "ASML Holding(ASML) Stock Price Today | Quotes & News",
      "kalla": "Moomoo",
      "lank": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZ3NLMkRpcEZWOUtkMXFKNjhLcFExYjNtQmVmTTROLWI1SkRNVzc2RTBlZjFIOU5GdllYYkZKOE51TFVrZXBJQVk5eWxjRHk1TkFWeVo4NmpIZ0VsNHNwclZ1YzJLOFZ0RGEtckg4QkptUkZCaGRfLWdqd1ZJeGd6R1BfWDJpUnRTQl9YUWlkLTluZjdCdHhKM1dTbWdxS3VmZVRfMmlFSVpMUFRJbXRTNXNUaHF0QzdRWkpTZWoyZHFWbGVlSjRPZGlIbGdtN0RtTV9hcDc2MjZhaFlLN0VGZURJX25XZ0xZc203MnB1VURONnFFbkpIX2NVYmVmNnpJaDI4VmNLdmxFZkZxWEkxY1pHVjkxa1hTTkJscmJzYjI0VFVIcGRlR3p4aUs?oc=5",
-     "fran": "google-en"
-    },
-    {
-     "tid": "2026-12-08T14:49:32Z",
-     "titel": "Graphique interactif des capital-actions ASML261211C02080000| Capital-actions ASML Dec 2026 2080.000 call",
-     "kalla": "Yahoo Finance France",
-     "lank": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmYUNPSFZQY0Zvc1dSRWpBNjc1dm80M1dpLUNyb0w3UVp3NGFLLVVZeXkzZ084TWh5enZzR2lCMDl6SUItTUdBR28yeGpfOGo4U2dpYmdqbkh0OTdPX09VYWUySjU?oc=5",
      "fran": "google-en"
     },
     {
@@ -2122,6 +2109,13 @@
      "titel": "ASML Dec 2026 1690.000 call (ASML261211C01690000) interactive stock chart",
      "kalla": "Yahoo Finance Australia",
      "lank": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YcjdpTzVpMnh3em92emo4VVlwU3UwUWVRQlVCdXNPa0cxSjlhWU91NVJmQ0twa3I3NldQWEZuYXlwMWptT0dEc1pUVlJ2SWYxMUVJdEp6RDMyY1FpZXBnWG1WOFIzTjExTmloV2xn?oc=5",
+     "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T12:46:47Z",
+     "titel": "ASML, Onto, Teradyne in focus as GF highlights trio despite chip equipment concerns",
+     "kalla": "Seeking Alpha",
+     "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTVkZURhcmxtZ180ZFY5UUowdElUajlwUERuV3gtdUVZLTQ5dDQ0aUtQSU9XTmcyOERTVmVwM3gzSEpuZDRwcEdNZ0hicFhoWWdyQTkzeWhXZkxUcFdsZ284UzBXR3hMNmFWaFRzQWxZZ28wN2REZkxldkFIVE95OEpIZkU4a29ZTFBvOEVGSC1NSU0tODVQMU5zNUQyakxTYTc4RWdhSXpzZmEtVE02VkVmcE45WHIwLTVZ?oc=5",
      "fran": "google-en"
     }
    ]
@@ -2230,15 +2224,6 @@
      "utdrag": "Gentari and BYD have launched the country’s first high-capacity electric vehicle (EV) charging hub in Malaysia with the official introduction of the flagship BYD Flash Charging Hub at the Petronas KLIA2 station, located near the … In BYD, Cars, Local News / by Anthony Lim / 8 December 2026 8:58 pm Prices, full specs, running costs and comparisons on paultan.org Car Buyer's Guide Anthony Lim believes that nothing is better than a good smoke and a car with character, with good handling aspects being top of the prize heap."
     },
     {
-     "tid": "2026-12-09T02:48:29Z",
-     "titel": "Comparison: BYD Dolphin G vs Renault Clio",
-     "kalla": "Autohled.cz",
-     "lank": "https://www.autohled.cz/en/porovnavac/byd-dolphin-g-vs-renault-clio",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GdDVGTFZoWkF0MzVYQ3o2QjZaWV9sR29LeDc4QktPaVNLSDl4OWhHUmtRY3NRa1l0bHdGN1JJaUJJREJsOWh3aWpuTDhZX3FodHluWnRNVjJfLVJaVWQ5aHB6a25UR0ZMYkNZS2cxOUtLT2Y3Zmc?oc=5",
-     "utdrag": "Comparison of BYD Dolphin G vs Renault Clio. Compare prices, specifications, dimensions and consumption."
-    },
-    {
      "tid": "2026-12-09T02:21:00Z",
      "titel": "(BYD) Trading Advice (BYD:CA)",
      "kalla": "Stock Traders Daily",
@@ -2341,6 +2326,13 @@
      "titel": "BYD Layout in Brazil’s Lithium Valley with Planned Investment of Approximately US$2 Billion to Build Battery Plant",
      "kalla": "NAI500",
      "lank": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZUxTSml3a3F3X09kMHd2SVZzM1VnTnFMMnhFMGFKclVuU2JDX3ZESUZQYmNvYS1HNktoLWdhOG04b2hHNnA0Y0tzVU5zNGNCWko4dzFtUXplR1BoQm96RUF5dmRFb2l3d2IyaGI2cUhzc2drU1dfWFRMelRYZ212Sm8zTHNGRXZxT1hRaDBtb1Y5dVNwUzlGMTJScTJHdWo3cmFuQ1RWN1IwVExuMDlqN3RqUnNrZkFyWXR6NFNCaVJOR2lwVWoyZ1A4M003dC1lclhwZ0JPUldBTm1VdEE?oc=5",
+     "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T15:10:38Z",
+     "titel": "BYD's fake Defender driven: it's actually quite good",
+     "kalla": "Autocar",
+     "lank": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jc2szNW1renBNVjB3V0J3RHVUbm9qZHZqWG9OTWRiZTJaTnM2RGtnLWNjUVFZWnlDbThWeUpueFEyTTRQNThyaTFaMWFOTlpJYVhKX2s4cWs?oc=5",
      "fran": "google-en"
     }
    ]
@@ -2610,7 +2602,7 @@
    "namn": "Rocket Lab",
    "antal": {
     "yahoo": 11,
-    "google-en": 81
+    "google-en": 82
    },
    "fel": {},
    "nyheter": [
@@ -2653,19 +2645,15 @@
      "tid": "2026-12-09T03:03:02Z",
      "titel": "NASA Picks Rocket Lab, Impulse Space for GDC",
      "kalla": "CASRAI",
-     "lank": "https://casrai.org/news/nasa-picks-rocket-lab-impulse-space-geospace-dynamics-constellation",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEd4T3gtblpqQlNJQ2JMQ2RvOUlCT3Q0Q3Y4Nm1XZ2ZFZXZVUUxQTElPQXlpcXhvdkVWQzNFQ05lOFBtdVE2cEhOejlpNzVuc2IybXJUSEJCUUxZS0w3R0JzaGpvNmkxQTA1X1VaM2o2Ny1YdGhXMDRzSm1KakE2SEUweW5YQjA3bXByeGJERG5nQWktUWc?oc=5",
-     "utdrag": "NASA names Rocket Lab and Impulse Space first vendors for the Geospace Dynamics Constellation; Sword launches late 2027. What it means for researchers. Photo: Grumpy Eye / Wikimedia Commons, CC BY-SA 2.0 (cropped). Source · Licence NASA announced on 8 December 2026 that Rocket Lab and Impulse Space are the first vendors for its reformulated Geospace Dynamics Constellation (GDC) mission, which will measure space weather in very low Earth orbit. A first spacecraft, GDC Sword, is planned to launch no earlier than late 2027. For heliophysics researchers and the offices that manage NASA awards, the selection moves a long-delayed mission into hardware."
+     "lank": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEd4T3gtblpqQlNJQ2JMQ2RvOUlCT3Q0Q3Y4Nm1XZ2ZFZXZVUUxQTElPQXlpcXhvdkVWQzNFQ05lOFBtdVE2cEhOejlpNzVuc2IybXJUSEJCUUxZS0w3R0JzaGpvNmkxQTA1X1VaM2o2Ny1YdGhXMDRzSm1KakE2SEUweW5YQjA3bXByeGJERG5nQWktUWc?oc=5",
+     "fran": "google-en"
     },
     {
      "tid": "2026-12-09T02:54:07Z",
      "titel": "Rocket Lab secures $36.8 million NASA contract for GDC spacecraft",
      "kalla": "scanx.trade",
-     "lank": "https://scanx.trade/stock-market-news/companies/rocket-lab-secures-36-8-million-nasa-contract-gdc-spacecraft/58314085",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0dMRWcwLUVWV3FhalNjNldHYUpvWTZaZjBSTlduR0V0NkwzUGpXZGV4MkotaHJMUEZycFUxUGpZbVpCTjU3WnFWSVRNNDRzX21jbS0yRWpOUV9jRXdRakF6OVVHQlQ4eHduVkpXOEFtYkNCa3luWUVaY0U0bld0R0ZxNFA1S2tmVmhmRXQ5VGdXQkFnOExlYVVpQTlXSnFTWEZuLXFrTDZqclBtNUxjZW00OWI2d2k1?oc=5",
-     "utdrag": "Rocket Lab awarded up to $36.8 million by NASA for GDC mission. Spacecraft will be the first all-electric Photon using Gauss propulsion. Scheduled to launch on Electron rocket from New Zealand no earlier than late 2027. [Rocket Lab Corporation](https://scanx.trade/us-stocks/RKLB-rocket-lab-corp) has been awarded a contract worth up to **$36.8 million** by NASA to design, build, launch, and operate a spacecraft for the *Geospace Dynamics Constellation* (GDC) mission. The award was made through NASA’s Flight Opportunities program. ## Mission scope and objectives The GDC mission is managed by NASA’s Science Mission Directorate (SMD) Heliophysics Division."
+     "lank": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0dMRWcwLUVWV3FhalNjNldHYUpvWTZaZjBSTlduR0V0NkwzUGpXZGV4MkotaHJMUEZycFUxUGpZbVpCTjU3WnFWSVRNNDRzX21jbS0yRWpOUV9jRXdRakF6OVVHQlQ4eHduVkpXOEFtYkNCa3luWUVaY0U0bld0R0ZxNFA1S2tmVmhmRXQ5VGdXQkFnOExlYVVpQTlXSnFTWEZuLXFrTDZqclBtNUxjZW00OWI2d2k1?oc=5",
+     "fran": "google-en"
     },
     {
      "tid": "2026-12-09T01:54:48Z",
@@ -3211,7 +3199,7 @@
    "namn": "Harmony Biosciences",
    "antal": {
     "yahoo": 3,
-    "google-en": 11
+    "google-en": 12
    },
    "fel": {},
    "nyheter": [
@@ -3314,7 +3302,7 @@
    "namn": "Sandisk",
    "antal": {
     "yahoo": 7,
-    "google-en": 96
+    "google-en": 97
    },
    "fel": {},
    "nyheter": [
@@ -3458,10 +3446,10 @@
      "fran": "google-en"
     },
     {
-     "tid": "2026-12-08T13:38:00Z",
-     "titel": "Kioxia and Sandisk unveil 9th-gen QLC flash memory technology By Investing.com",
-     "kalla": "Investing.com UK",
-     "lank": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHFVLWRrdGY4amNrTVVvZE1yb0pXNmpySS05OE9jV1AxeG5pMGg4cTVVc3BsTzVEb2NpN3J5Z1VieVJuZlVNdVdZOERRbllOQ0FlOFp0VmI0aGYyWmlJbnZPMlRmYlMySWdEaXkteTFWWGN2UW8zal9yZEVxc3Y2TjNGRE5VcFhkZXVJSllXWHpSbnBtUGp3c1VDM2pRX2FMcWRXS0ZraDh6UXVnRXl2aEstdWg1Z3Y1YlRrWlln?oc=5",
+     "tid": "2026-12-08T13:31:31Z",
+     "titel": "Nvidia, Micron and Sandisk: Which Stock Has the Most Upside After the Latest Selloff? Wall Street Weighs In",
+     "kalla": "TipRanks",
+     "lank": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa3FaQTlMUTZVSG0xbDRGOGFNcFp1RnBrNWFYWmZkaGx3REtkUWx6MTR0MHZ0WG1VTlhkRW1xX3NzWVV1MU10dEdGQ2JmUFhZQkwyejRXMHZEdWtvRU1rTXR2UmxleDQza1gwOTVKakZ4ZVN2UEZfdUozYTcySnN4MmFVRjRMVmpzWkU0U0dGdDZaamFWWGhQa2wyLTFHdXQ3NjZxMzY2NlFUWUlQek1iTXo1YlNFYTlFczVtZHd4dGY1dmViWENEM1VaQXZEcXFUY2V2Y1EzUjl0QQ?oc=5",
      "fran": "google-en"
     }
    ]
@@ -3980,7 +3968,7 @@
    "namn": "Visa",
    "antal": {
     "yahoo": 9,
-    "google-en": 22
+    "google-en": 24
    },
    "fel": {},
    "nyheter": [
@@ -4104,6 +4092,13 @@
      "fran": "google-en"
     },
     {
+     "tid": "2026-12-07T05:18:35Z",
+     "titel": "Visa Inc. (VISA.VI) Stock Price, News, Quote & History",
+     "kalla": "Yahoo! Finance Canada",
+     "lank": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBELURybXlxTGNpQUUyMkI1emt4eE5jWGdXS2FxeFdsOWFKNERXZGUtQ2hnU0ZGcUFESU9qY2hUcDU3RGt1eFhtTV9sS0tJcHRWUEFZTDVR?oc=5",
+     "fran": "google-en"
+    },
+    {
      "tid": "2026-12-06T15:50:56Z",
      "titel": "Visa (V): A Payments Compounder Adapting to Stablecoins",
      "kalla": "Yahoo Finance",
@@ -4130,13 +4125,6 @@
      "titel": "Form 4 Visa Inc: Paul D. Fabara (CHIEF RISK & CLIENT SVCS OFC) For: 3 December",
      "kalla": "Investing.com South Africa",
      "lank": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcUszd1JGMXR6elNnbjRzYnJ2aXhBTlpQdm0tdURaVmZ2NkU4OFJwa2Y5Slp6MEVyMXJBcWI5ai1wek0ybE1scjVKZXUwbm9hQnNVS0M5c0hkaDQtWFdIeWFUOGwtRzNjZnFGcTdlbVNrWEY5Y3B2NGduQzk5b01CY0VTbldtSlRCQW1WRDdVWGZkMjkyOEZmSk91UkVwaDR1QmNVVTNUeENKQ29EbjBkd3ZZbHFUWkx0RUhXaXhsMmN4TUJFR1JvV21jdmNIUQ?oc=5",
-     "fran": "google-en"
-    },
-    {
-     "tid": "2026-12-05T12:55:00Z",
-     "titel": "Visa (NYSE:V) Builds A Stronger Digital Payments Security Network",
-     "kalla": "Kalkine Media",
-     "lank": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdTBuaHkxU044YklaalNoMldvVWEzWkVvWFdRd2FYZTYxa3R6UHN2dm8xaHZoMlpoMTMzU0tLMFBtOURaU015VW56NzJsTFFaWm44SGR3X2pwRnRIbzM5RXJoV09FM2owU0EtcGlQZjQydHlrbGNqbDRRWGdKdHNReGR2bmZFYUlIQ3ZtcnFrbVF4ejJHS1ZmZnNWSXRWUFVfa1p0d3hlN3BjTXM?oc=5",
      "fran": "google-en"
     }
    ]
@@ -4192,7 +4180,7 @@
    "namn": "Apple",
    "antal": {
     "yahoo": 10,
-    "google-en": 71
+    "google-en": 72
    },
    "fel": {},
    "nyheter": [
@@ -4226,10 +4214,8 @@
      "tid": "2026-12-09T04:35:35Z",
      "titel": "Apple looks to launch robotic version of new HomeView device next year, Bloomberg reports",
      "kalla": "Seeking Alpha",
-     "lank": "https://seekingalpha.com/news/4680598-apple-looks-to-launch-robotic-version-of-new-homeview-device-next-year-bloomberg-reports",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktYTUV3QnA0Ny1RUkN3N3N3RUJIUzJ0ZllKaEpfdHYzcnFqMTdqLW12VEFtbmRnRV9lTHVDSEdNYTV5WWpINDJjRDVrRHI2V3JyY2pzaGlxQ3NNTTQzWDlqbDNyaXNONlNsS0FtOGttbTRCLTNSWlRORnBObEJRTlhYdXZUQVRBM3lEeGhjWk51V1RRRk9pb1BpMGdsYTRxYU9OdUV5U3RlbzA5T0V6WnJMNnRiclhMWFRHWkUxbk16VGtJ?oc=5",
-     "utdrag": "Bloomberg reports Apple is aiming for a 2027 consumer release of a robotic HomeView smart display with a movable screen and a hub for AI offerings."
+     "lank": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktYTUV3QnA0Ny1RUkN3N3N3RUJIUzJ0ZllKaEpfdHYzcnFqMTdqLW12VEFtbmRnRV9lTHVDSEdNYTV5WWpINDJjRDVrRHI2V3JyY2pzaGlxQ3NNTTQzWDlqbDNyaXNONlNsS0FtOGttbTRCLTNSWlRORnBObEJRTlhYdXZUQVRBM3lEeGhjWk51V1RRRk9pb1BpMGdsYTRxYU9OdUV5U3RlbzA5T0V6WnJMNnRiclhMWFRHWkUxbk16VGtJ?oc=5",
+     "fran": "google-en"
     },
     {
      "tid": "2026-12-09T03:55:00Z",
@@ -4524,7 +4510,7 @@
    "namn": "Bank of America",
    "antal": {
     "yahoo": 11,
-    "google-en": 86
+    "google-en": 85
    },
    "fel": {},
    "nyheter": [
@@ -4691,7 +4677,7 @@
    "antal": {
     "yahoo": 0,
     "google-sv": 5,
-    "google-en": 5
+    "google-en": 6
    },
    "fel": {
     "mfn": "hittade inget entity_id på mfn.se/all/a/epiroc"
@@ -4770,6 +4756,15 @@
      "kalla": "Yahoo! Finance Canada",
      "lank": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VRENTSDJvaUt3aC1ucjdmVVR0TkNqaXJrem1RZUEwTl8tVTZFQzM4R0N2WmFFcGdVSWRvZ05jcmV5S1B5WkF2bnlHQzViNFoyZW5kcGItc01seTIxOHB0eUxB?oc=5",
      "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-04T08:27:21Z",
+     "titel": "BNP Paribas lowers price target for Epiroc to SEK 280 (300), reiterates outperform - BN",
+     "kalla": "www.marketscreener.com",
+     "lank": "https://www.marketscreener.com/news/bnp-paribas-lowers-price-target-for-epiroc-to-sek-280-300-reiterates-outperform-bn-ce7851d2d88df722",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDYwNG1FZ0c2dHN5RWt3V3phZzBpNnR4NUtTTkpRaDE1S3ZoWW5WT1ZibGkyVHZHRmkwZWFzckRGdDJxSzJjVERmdkQtdGRNSXVPdGVyTFdxUE5uMUpzWXFYcm1xRG9YN1plZTBTSjZDa1NyRDFIME04Z2JiUDQxVm54QXdDb0tOR2RRb2VLTG1GcEJKampHZXZRZ2s2ajNRN2cybEZaVW5DdGtNU3RJckNuUUhDSWJudFBHSE5MRk9LZ0h1aDR4R2dvc3JMQURZ?oc=5",
+     "utdrag": ""
     }
    ]
   },
@@ -4779,16 +4774,27 @@
     "mfn": 1,
     "yahoo": 0,
     "google-sv": 1,
-    "google-en": 7
+    "google-en": 9
    },
    "fel": {},
    "nyheter": [
     {
+     "tid": "2026-12-09T02:09:14Z",
+     "titel": "Thule Group AB (publ) (THLPF) Seasonal returns chart",
+     "kalla": "Yahoo Finance UK",
+     "lank": "https://uk.finance.yahoo.com/quote/THLPF/seasonality/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41cXVSSzZONG1CZjNoOUF3MVUwLUlTUWpFbk9rYzhISHlQRHk0Y0xjY3F6Y1F3NThqOUFXZ3ZtYS1JZ0xfM09jUDBxbEF4dDNiYlhEUzhrYWV2SktPNE1QMHpoOA?oc=5",
+     "utdrag": "Thule Group AB (publ) (THLPF) seasonal returns chart provides the mean and median returns by month to inform your investment strategy."
+    },
+    {
      "tid": "2026-12-08T22:44:43Z",
      "titel": "EXEC: Thule to Close Connecticut Production Facility, Eliminate 78 Jobs",
      "kalla": "SGB Media",
-     "lank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2UzNlhsSS0zdDh4WDBCT3Byb19BTkZ0dDJyRWV1aUc5TlY5Y21jM3FRRmZPYkxwdWtGbVIzektaXzQ1UXRKdEV6Q2ttRHRXdVZoRHdVQloxN2pNX1hxbmZBemttNHQ1Wl9BNUw5RlJoSnYxZmozMk5EZEVKaE9rWjUwSnlZanZITHJHTU0ybnFnQVlYZDYw?oc=5",
-     "fran": "google-en"
+     "lank": "https://sgbonline.com/exec-thule-to-close-connecticut-production-facility-eliminate-78-jobs/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2UzNlhsSS0zdDh4WDBCT3Byb19BTkZ0dDJyRWV1aUc5TlY5Y21jM3FRRmZPYkxwdWtGbVIzektaXzQ1UXRKdEV6Q2ttRHRXdVZoRHdVQloxN2pNX1hxbmZBemttNHQ1Wl9BNUw5RlJoSnYxZmozMk5EZEVKaE9rWjUwSnlZanZITHJHTU0ybnFnQVlYZDYw?oc=5",
+     "utdrag": "Thule Group plans to close its production facility in Seymour, Connecticut, at the end of 2027, eliminating 78 jobs as the Swedish outdoor products company consolidates its North American manufacturing footprint to improve supply chain efficiency. EXEC: Academy Sports Raises Outlook as Holiday Sales Accelerate, Hoka Expansion Gains Momentum December 8, 2026 EXEC: Luxury Footwear Emerges as Market’s Weakest Category, Bain Forecasts December 8, 2026 EXEC: Academy Sports’ Q3 Results Face Higher Bar After Stock Rally December 7, 2026 EXEC: Frasers Group Reportedly Eyes Acquisition of END."
     },
     {
      "tid": "2026-12-08T18:38:23Z",
@@ -4805,17 +4811,17 @@
      "fran": "google-en"
     },
     {
-     "tid": "2026-12-08T15:01:29Z",
-     "titel": "Thule to achieve $5m in annualized cost savings",
-     "kalla": "www.marketscreener.com",
-     "lank": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLU9HTGZlOFJ3WEVfWVBPTmd3ZGZzZ0hhQVYtcnFUa3ZIMHhMMUdkSWhQcHFVSGpYWERick9VOVpmY1U0S29kdzdDdmdDSDE1VUF0WDJKVU1hd1dWSVd0XzdLV21MdWl5MlFwdFlQZWx3aTNEbnVuSmpYN09KYTF6WFFpYVNKRm5nX1pWemVHN0JNWXZzYjRaQVlJZ2h1UkIz?oc=5",
+     "tid": "2026-12-08T15:38:59Z",
+     "titel": "Thule details North American growth investments and supply-chain changes",
+     "kalla": "TipRanks",
+     "lank": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUjlRU3ZaSG5XQjFNWXhXNUU1TXhBN3Jkdy1XVlZiX1FfdmctSzFrRC0ycWgtU0hvV0pIdFlWSDNnUUQzSDJDNmJQWXR2aWotRms1bERHSDlwcnFrdHJ0cjVmbmFBOFQ0aVU1MlZDNVUxd1VZaWhtZlVXVGdrRW9RQThjam9wcUI2NzFval95dGhYV200a3NHREI4TzF0Z184UGl3U2NnU05QU1RZNlhzQzFyOVBqc3hYNHQ0cThkS3pmdw?oc=5",
      "fran": "google-en"
     },
     {
-     "tid": "2026-12-08T15:01:18Z",
-     "titel": "Thule to close production facility in Connecticut",
-     "kalla": "marketscreener.com",
-     "lank": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXo4QXhzU3R0SktHREZvbVdxaXl1RTFHeW5XMTVCVXJBcDMwRXY0OUpRQk9yZjd2TFhRR2hTd0FSd3NXVnY0ZUM1N0xNMVlrZlBIdnVZWkJhS1RYYXlPY3RMLXhTM3lGRWpJdzZzZzNpRnJFNWN1Q0ZWUUZIdUxDNHhMMUI2WkVVNDFJY0cyM0RyZ3F1RjBOUnFZZ0JDQkpJMElHNQ?oc=5",
+     "tid": "2026-12-08T15:02:29Z",
+     "titel": "Thule incurs one-time costs of $12m",
+     "kalla": "www.marketscreener.com",
+     "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc1dGLXRVc2FFT0V1RVg0dFl6YjdGQlFrTjFtSVhNcURRejBMbDlhcDhjSGZSX2pYbjk5bVJkVktaeTBTaGtDbUlhWnpGQnNNRmlZMWJHNzUwLVRBU2tKY3dYZDFMU2g4NFdPa2JPa2ZnbHhtNm5zRXJQSzFBdVpFVkpsMUlzSV9lWno1NmxmSnA?oc=5",
      "fran": "google-en"
     },
     {
@@ -4838,6 +4844,13 @@
      "titel": "Thule steps up growth investments and optimizes the supply chain in North America",
      "kalla": "TradingView",
      "lank": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQmpFeUowRURENC1Zc1dNeDU2Ylh6QU8xV3VRTHEzTFZZOExaR0RYMUpLVFVtS2k1MjFKc2dzbjhxX0cyT05RRnVxMHUwRnZTVU5RR3NkOVBYUld6aG9DRmJ4Y2pVYnhnOXJtbkVFcTRmRlIwZHQzbUlpUjJySEFxTHc1OTVYNTZ4VUVrZzRmZU5ZcVR5dzgwZGVRVW1oOWdpYkVhNF9Cd2V0RGlsMEF1bzVOamNmRm5remI4V0xibGRxb0NBVU84WS1oRGJQRTlkNUNPci1jeVMxNTUxTlh6NQ?oc=5",
+     "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T15:00:00Z",
+     "titel": "Thule Group Closes Connecticut Plant and Targets USD 5m Annual Savings in North America Restructure",
+     "kalla": "kalkine.co.uk",
+     "lank": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkxKS0Z3V0VfWG9lelk5Ml9tWllNNmpTTmxmRDVYbmhkSlh2bGxoaHRrWnlLeTQxVW5WSmhEUVIzU3ZYLTN3ZUxzc2NXeTcwZDZhbEpEZ19NRVRXbTAtV1FUNnBSRnEzLWM2UFQ1MElTVnhEX1JJeWpUNnlkaDVUVi0zM1Bjb3NSeXQxUUFjTS10bTZkYUtDUkFSMW90VEJNeXJocVpFLW51aDM0VFlBSDRqUXMwVFRvSzU5RE15WVZxV25jLW5CbnZFU29aLVZHN0NudmhYcw?oc=5",
      "fran": "google-en"
     },
     {
@@ -4899,6 +4912,13 @@
    "fel": {},
    "nyheter": [
     {
+     "tid": "2026-12-06T21:10:53Z",
+     "titel": "Gubra A/S (PI3.DE) Stock Forum & Discussion - Yahoo Finance",
+     "kalla": "Yahoo! Finance Canada",
+     "lank": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yWXpqZXRPbXFNUWRHakZQS2JlVnl4RkZUSHVUTTM4ZFMyMXJCaVVFRURzZjdnM21mWFh6bVhyQWE0MS13TGZQR2NMVXJDT0xBSlp5MGxuZlVxS05qYjRXcm9R?oc=5",
+     "fran": "google-en"
+    },
+    {
      "tid": "2026-12-06T20:29:20Z",
      "titel": "Gubra A/S (PI3.DE) Analyst Insights, Price Targets & Recommendations - Yahoo Finance",
      "kalla": "Yahoo! Finance Canada",
@@ -4917,13 +4937,6 @@
      "titel": "Gubra A/S (PI3.DE) Analyst Ratings, Estimates & Forecasts - Yahoo Finance",
      "kalla": "Yahoo! Finance Canada",
      "lank": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81NEhNa3pKNHZHZzRhYjlRVTRJOWR1QndEODFaN2VSb21rTmxWNFI0MTFJMmhCMDhoaEtCc1dhVTI4OFVHdGlwbHhtRUlqbHlJR3RCSVVaSVN6QlRaTGhHUQ?oc=5",
-     "fran": "google-en"
-    },
-    {
-     "tid": "2026-12-04T16:35:40Z",
-     "titel": "Gubra A/S (PI3.DE) Stock Forum & Discussion - Yahoo Finance",
-     "kalla": "Yahoo! Finance Canada",
-     "lank": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yWXpqZXRPbXFNUWRHakZQS2JlVnl4RkZUSHVUTTM4ZFMyMXJCaVVFRURzZjdnM21mWFh6bVhyQWE0MS13TGZQR2NMVXJDT0xBSlp5MGxuZlVxS05qYjRXcm9R?oc=5",
      "fran": "google-en"
     }
    ]
@@ -4991,13 +5004,6 @@
      "lank": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html?.tsrc=rss",
      "fran": "yahoo",
      "utdrag": "Investing.com -- Neither stock is cheap, and the value edge is split. Visa Inc (V) is cheaper on forward earnings. Mastercard Inc (MA) scores better on quality and on the fair-value gap. Both trade near 52-week highs after rallies of roughly 25–34% over the past year. Forward P/E calculated as the live price divided by the sum of the next four quarters' median analyst EPS (through Sep 30, 2027). Fundamentals are as of Sep 30, 2026, and fair value and analyst upside are as of Dec 8, 2026, 2:22 PM EST. Visa's edge: It carries a lower forward multiple, about 1.3 turns below Mastercard. Its trailing P/E was 35.3x at Sep 30, 2026, against 36.0x for Mastercard at Dec 31, 2025."
-    },
-    {
-     "tid": "2026-12-08T17:24:11Z",
-     "titel": "Mastercard Inc. (M4I.SG) Q2 FY2026 earnings call transcript",
-     "kalla": "Yahoo Finance",
-     "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWo5WHBOS3dJZ29jSjFKZXB2LVdqcThXNVdEbzhMTkxMSXZZTjhsSmVjWnlNNkpVMHIybS1ldkRRckU4YUlkWWlvcE5ETlJPMXduTUdYd2F4RlVEY2hGdHdqRktTN21JWGZNYmpLc3NaSldXd2xvd21hOG1hMDAwX21LSE5WN2tyQXlBdmZqcVpPQQ?oc=5",
-     "fran": "google-en"
     },
     {
      "tid": "2026-12-08T17:10:00Z",
@@ -5084,6 +5090,14 @@
      "kalla": "The Paypers",
      "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVEVOVi04NVpXdkZlZ1h1V1NHaHFnanBPNkJ4OW50LTNRWVpBWVpsRFFRQkNscERPYkFKY2hmeFFWeEN2ZUR1UEZyWkdqa1I1V1R6aDhxTmhZQ3BxUHFlNy1OcF9hZ2JmOTdfSTBRY19JLWl0NWdFZTFsNDhLdmZlM3plTEJQTTZYNkQxVTh6RWRvZjBuZmZBWmk5WWZPUQ?oc=5",
      "fran": "google-en"
+    },
+    {
+     "tid": "2026-12-08T12:12:29Z",
+     "titel": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner",
+     "kalla": "Yahoo Finance",
+     "lank": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html?.tsrc=rss",
+     "fran": "yahoo",
+     "utdrag": "Mastercard (NYSE:MA) is working to keep Capital One's credit card business as Capital One tests moving onto the Discover network. Capital One has already shifted its debit card portfolio from Mastercard to Discover following its acquisition of Discover Financial Services. The current testing phase focuses on Capital One's credit card transactions and how they would be processed on Discover's infrastructure. The potential move of Capital One's credit card portfolio to Discover is just one piece of the broader Mastercard story. Ask Charlie what the 3 other big wins mean for this Capital One-Discover test."
     }
    ]
   },
@@ -5275,7 +5289,7 @@
      "lank": "https://tradersunion.com/currencies/price/9999-hkd/",
      "fran": "google-en",
      "glank": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaaGZOSVcwU0RaZ3ZfQ1RaalY4ZENCM3JnZFQ2Uks2ZEdKTXlicW1KclVfSG1aNnBFUVFMb3pGcE9QWXVTaFd3cnM1aEtrQnlsVlliVW93S1RHWTlZV2JIMQ?oc=5",
-     "utdrag": "NetEase, Inc. (9999/HKD) stock price today is 166.9 HKD with a 24-hour change of 0.85%. View the real-time NetEase, Inc. stock chart and key fundamentals. Shows key support, resistance, and pivot levels calculated using the Classic Pivot Points method for the selected timeframe. Shows key support, resistance, and pivot levels calculated using the Classic Pivot Points method for the selected timeframe. Shows the broker`s regulation and safety level based on factors such as tier-1 regulation and investor protection. Learn how we evaluate brokers. TU Stock Score summarizes key factors to assess overall investment attractiveness. Lower than 51% of companies in the Communication Services sector."
+     "utdrag": "NetEase, Inc. (9999/HKD) stock price today is 166.5 HKD with a 24-hour change of 0.60%. View the real-time NetEase, Inc. stock chart and key fundamentals. Shows key support, resistance, and pivot levels calculated using the Classic Pivot Points method for the selected timeframe. Shows key support, resistance, and pivot levels calculated using the Classic Pivot Points method for the selected timeframe. Shows the broker`s regulation and safety level based on factors such as tier-1 regulation and investor protection. Learn how we evaluate brokers. TU Stock Score summarizes key factors to assess overall investment attractiveness. Lower than 51% of companies in the Communication Services sector."
     },
     {
      "tid": "2026-12-08T13:05:29Z",
@@ -5378,7 +5392,7 @@
    "namn": "Ubiquiti",
    "antal": {
     "yahoo": 1,
-    "google-en": 13
+    "google-en": 12
    },
    "fel": {},
    "nyheter": [
@@ -5402,15 +5416,6 @@
      "kalla": "Yahoo Finance UK",
      "lank": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14WjlqNWE0Vm50a3pvb0kyZTI0RWdhTDdNdC1sV1Z6UlBBWlh6ZDhHMGdNZ3l5UjgyLUlPTzlhLUZHQVliVUZjNUtES3NHRm8?oc=5",
      "fran": "google-en"
-    },
-    {
-     "tid": "2026-12-07T04:03:00Z",
-     "titel": "Ubiquiti (UI) Stock Chart",
-     "kalla": "Stock Titan",
-     "lank": "https://www.stocktitan.net/charts/UI/",
-     "fran": "google-en",
-     "glank": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xUEdCbkN3MmRLdXNLeUdod1R2MDBQdHVaRDBJRGE2cVJBbDJ4Y1huMVFzODhySHBZWkczNFZKcDZ0X05yV25QUDEtZkFtZw?oc=5",
-     "utdrag": ""
     },
     {
      "tid": "2026-12-06T11:46:05Z",
@@ -5499,7 +5504,7 @@
   "marknad": {
    "namn": "Marknaden",
    "antal": {
-    "google-sv": 73,
+    "google-sv": 69,
     "google-en": 91
    },
    "fel": {},
@@ -5544,8 +5549,10 @@
      "tid": "2026-12-09T04:42:00Z",
      "titel": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
      "kalla": "Bloomberg",
-     "lank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-     "fran": "google-en"
+     "lank": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+     "utdrag": ""
     },
     {
      "tid": "2026-12-09T04:20:00Z",
@@ -5560,8 +5567,10 @@
      "tid": "2026-12-09T04:14:49Z",
      "titel": "US Stock Market today: Tech stocks rebound, Treasury yields top 5%",
      "kalla": "Beinsure",
-     "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1hEYlROZXNSN3lsNlV4cEhyNmJtS0IwWXJmLWtreEZEVU1ZOTA5NFBhUmZCWTFtNHFZNng3bEtIZC1NbjZ6ZzJocnpWQzYtTHMxOWxIb1BOWDFncGhqRUNRWjE0dzBuSDJZLUFyVGF6Z0NtMTV6aDNYNUxISjZqa2VsTDlCOHMzQUtkcw?oc=5",
-     "fran": "google-en"
+     "lank": "https://beinsure.com/news/us-stock-market-today-tech-stocks-rebound-treasury-yields/",
+     "fran": "google-en",
+     "glank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1hEYlROZXNSN3lsNlV4cEhyNmJtS0IwWXJmLWtreEZEVU1ZOTA5NFBhUmZCWTFtNHFZNng3bEtIZC1NbjZ6ZzJocnpWQzYtTHMxOWxIb1BOWDFncGhqRUNRWjE0dzBuSDJZLUFyVGF6Z0NtMTV6aDNYNUxISjZqa2VsTDlCOHMzQUtkcw?oc=5",
+     "utdrag": "US stocks recover on December 8 as Microsoft leads technology gains. Nvidia extends losses, Treasury yields exceed 5%, and Wall Street awaits the Fed US stocks advanced on Tuesday as investors returned to large technology companies following two sessions of heavy selling. Software, cloud computing and cybersecurity stocks supported the recovery, while semiconductor manufacturers, banks and homebuilders remained under pressure. The information technology sector gained 1.4%, leading the S&P 500‘s 11 industry groups. However, the Russell 2000 declined, indicating that buying activity remained concentrated in larger companies."
     },
     {
      "tid": "2026-12-09T04:05:00Z",
