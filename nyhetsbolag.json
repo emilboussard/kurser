@@ -48,5 +48,6 @@
  "ubiquiti": {"namn": "Ubiquiti", "sok": [["en", "Ubiquiti"]], "yahoo": "UI", "mfn": null, "ord": ["Ubiquiti"]},
  "rvrc": {"namn": "RVRC (RevolutionRace)", "sok": [["sv", "RevolutionRace"], ["sv", "RVRC Group"]], "yahoo": "RVRC.ST", "mfn": "rvrc-holding", "ord": ["RevolutionRace", "Revolution Race", "RVRC"]},
  "berner-industrier": {"namn": "Berner Industrier", "sok": [["sv", "\"Berner Industrier\""], ["sv", "\"Zander & Ingeström\""], ["en", "\"Berner Industrier\""]], "yahoo": "BERNER-B.ST", "mfn": "berner-industrier", "ord": ["Berner Industri", "Zander & Ingeström"]},
+ "bravida": {"namn": "Bravida", "sok": [["sv", "Bravida aktie"], ["sv", "\"Bravida\""], ["en", "\"Bravida Holding\""]], "yahoo": "BRAV.ST", "mfn": "bravida-holding", "ord": ["Bravida"]},
  "marknad": {"namn": "Marknaden", "sok": [["sv", "Stockholmsbörsen"], ["en", "\"Wall Street\""], ["en", "\"stock market today\""]], "yahoo": null, "mfn": null, "ord": ["börs", "OMX", "Wall Street", "stock", "S&P", "Nasdaq", "Dow"]}
 }
